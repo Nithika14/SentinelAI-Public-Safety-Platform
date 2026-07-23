@@ -1,0 +1,50 @@
+.sidebar {
+  position: fixed;
+  left: 0;
+  top: 0;
+
+  width: 260px;
+  height: 100vh;
+
+  background: #111827;
+
+  padding: 25px;
+
+  border-right: 1px solid #1F2937;
+
+  overflow-y: auto;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  color: #3B82F6;
+
+  margin-bottom: 50px;
+}
+
+.menuItem {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  color: white;
+
+  padding: 15px;
+
+  margin-bottom: 12px;
+
+  border-radius: 12px;
+
+  transition: .3s;
+}
+
+.menuItem:hover {
+  background: #1F2937;
+}
+
+.menuItem.active {
+  background: #2563EB;
+}

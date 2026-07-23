@@ -1,0 +1,26 @@
+.statCard{
+
+background:#16213e;
+
+padding:20px;
+
+border-radius:12px;
+
+width:240px;
+
+box-shadow:0 0 15px rgba(0,0,0,.3);
+
+}
+
+.statCard h3{
+
+font-size:18px;
+margin-bottom:15px;
+
+}
+
+.statCard h1{
+
+font-size:34px;
+
+}

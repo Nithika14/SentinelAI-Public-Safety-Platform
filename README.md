@@ -1,115 +1,16 @@
-# SentinelAI-Public-Safety-Platform -> AI-Powered Public Safety Platform
+# React + Vite
 
-SentinelAI is an AI-driven web platform that helps citizens identify cyber frauds, report cybercrime, detect counterfeit currency, visualize crime hotspots, and receive AI-powered cyber safety guidance.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
----
+Currently, two official plugins are available:
 
-## Features
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-- 🔍 AI Scam Detection
-- 💵 Counterfeit Currency Detection
-- 📈 Fraud Analytics Dashboard
-- 🗺️ Crime Heat Map
-- 🤖 Citizen Fraud Shield (AI Chatbot)
-- 📝 Online Complaint Reporting
-- 📄 Complaint PDF Generation
-- 🔎 Complaint Tracking
-- 🔐 Simple Login System
+## React Compiler
 
----
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Tech Stack
+## Expanding the ESLint configuration
 
-### Frontend
-
-- React.js
-- Vite
-- Axios
-- React Router
-- CSS
-
-### Backend
-
-- FastAPI
-- Python
-- Gemini AI API
-- JSON Storage
-
----
-
-## Folder Structure
-
-```
-SentinelAI
-│
-├── frontend
-│
-├── backend
-│
-└── README.md
-```
-
----
-
-## Installation
-
-### Backend
-
-```bash
-cd backend
-
-python -m venv venv
-
-venv\Scripts\activate
-
-pip install -r requirements.txt
-
-uvicorn main:app --reload
-```
-
-### Frontend
-
-```bash
-cd frontend
-
-npm install
-
-npm run dev
-```
-
----
-
-## Login
-
-Username
-
-```
-admin
-```
-
-Password
-
-```
-admin123
-```
-
----
-
-## Future Enhancements
-
-- Firebase Authentication
-- Email Notifications
-- AI Voice Assistant
-- Live Crime Data
-- Police Dashboard
-- Mobile Application
-
----
-## Vercel
-
-
-## Team
-
-Developed for ET AI Hackathon 2.0
-
-Project: SentinelAI
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.

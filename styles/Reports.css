@@ -1,0 +1,154 @@
+.reportsContainer {
+  max-width: 1100px;
+  margin: auto;
+  color: white;
+}
+
+.reportsContainer h1 {
+  font-size: 38px;
+  margin-bottom: 30px;
+  font-weight: 700;
+}
+
+/* ---------- Cards ---------- */
+
+.reportCard,
+.successCard,
+.trackCard,
+.trackingResult {
+  background: #1e293b;
+  border-radius: 15px;
+  padding: 25px;
+  margin-bottom: 30px;
+  box-shadow: 0 8px 20px rgba(0,0,0,.25);
+}
+
+.reportCard h2,
+.successCard h2,
+.trackCard h2,
+.trackingResult h2 {
+  margin-bottom: 20px;
+  color: white;
+}
+
+/* ---------- Inputs ---------- */
+
+.reportCard input,
+.reportCard select,
+.reportCard textarea,
+.trackCard input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 18px;
+  border-radius: 8px;
+  border: 1px solid #334155;
+  background: #0f172a;
+  color: white;
+  font-size: 15px;
+  outline: none;
+  transition: .3s;
+}
+
+.reportCard input:focus,
+.reportCard select:focus,
+.reportCard textarea:focus,
+.trackCard input:focus {
+  border-color: #3b82f6;
+}
+
+.reportCard textarea {
+  resize: vertical;
+}
+
+/* ---------- Buttons ---------- */
+
+.submitBtn,
+.trackBtn,
+.pdfBtn {
+  border: none;
+  border-radius: 8px;
+  padding: 14px 30px;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: .3s;
+}
+
+.submitBtn {
+  background: #2563eb;
+}
+
+.submitBtn:hover {
+  background: #1d4ed8;
+}
+
+.trackBtn {
+  margin-top: 15px;
+  background: #0ea5e9;
+}
+
+.trackBtn:hover {
+  background: #0284c7;
+}
+
+.pdfBtn {
+  margin-top: 20px;
+  background: #16a34a;
+}
+
+.pdfBtn:hover {
+  background: #15803d;
+}
+
+/* ---------- Success ---------- */
+
+.successCard {
+  text-align: center;
+}
+
+.successCard h3 {
+  font-size: 30px;
+  color: #22c55e;
+  margin: 20px 0;
+}
+
+/* ---------- Tracking ---------- */
+
+.trackingResult p {
+  margin: 12px 0;
+  font-size: 16px;
+}
+
+.descriptionBox {
+  margin-top: 15px;
+  background: #0f172a;
+  border-radius: 10px;
+  padding: 18px;
+  line-height: 1.6;
+  border: 1px solid #334155;
+  white-space: pre-wrap;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width:768px){
+
+.reportsContainer h1{
+font-size:28px;
+}
+
+.reportCard,
+.successCard,
+.trackCard,
+.trackingResult{
+padding:20px;
+}
+
+.submitBtn,
+.trackBtn,
+.pdfBtn{
+width:100%;
+}
+
+}

@@ -1,0 +1,67 @@
+[
+    {
+        "complaint_id": "SID20260001",
+        "name": "Nithika",
+        "email": "nithika@gmail.com",
+        "phone": "9876543210",
+        "city": "Chennai",
+        "incident": "UPI Fraud",
+        "description": "Lost \u20b95000 through QR code scam.",
+        "status": "Submitted",
+        "priority": "Low",
+        "officer": "Cyber Cell",
+        "created_at": "22-07-2026 21:04"
+    },
+    {
+        "complaint_id": "SID20260722211809",
+        "name": "Nithika O M",
+        "email": "nnithika349@gmail.com",
+        "phone": "08946019612",
+        "city": "chennai",
+        "incident": "OTP Scam",
+        "description": "cyber crime",
+        "status": "Submitted",
+        "priority": "High",
+        "officer": "Cyber Crime Cell",
+        "created_at": "22-07-2026 21:18"
+    },
+    {
+        "complaint_id": "SID20260722220258",
+        "name": "Nithika O M",
+        "email": "nnithika349@gmail.com",
+        "phone": "08946019612",
+        "city": "chennai",
+        "incident": "QR Code Scam",
+        "description": "money scam",
+        "status": "Submitted",
+        "priority": "High",
+        "officer": "Cyber Crime Cell",
+        "created_at": "22-07-2026 22:02"
+    },
+    {
+        "complaint_id": "SID20260722225054",
+        "name": "Nithika O M",
+        "email": "nnithika349@gmail.com",
+        "phone": "8946019612",
+        "city": "chennai",
+        "incident": "UPI Fraud",
+        "description": "I received a WhatsApp message claiming to be from my bank.\n\nThe sender asked me to scan a QR code to receive cashback.\n\nInstead, \u20b915,000 was deducted from my SBI account.\n\nTransaction Time:\n22 July 2026\n8:30 PM\n\nTransaction ID:\nUPI458963254\n\nBank:\nState Bank of India\n\nRequested Action:\nPlease freeze the beneficiary account and help recover my money.",
+        "status": "Submitted",
+        "priority": "High",
+        "officer": "Cyber Crime Cell",
+        "created_at": "22-07-2026 22:50"
+    },
+    {
+        "complaint_id": "SID20260723111303",
+        "name": "Nithika O M",
+        "email": "nnithika349@gmail.com",
+        "phone": "08946019612",
+        "city": "chennai",
+        "incident": "UPI Fraud",
+        "description": "upi fraud",
+        "status": "Submitted",
+        "priority": "High",
+        "officer": "Cyber Crime Cell",
+        "created_at": "23-07-2026 11:13"
+    }
+]
